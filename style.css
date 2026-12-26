@@ -99,7 +99,7 @@ header {
             rgba(80, 0, 120, 0.4),
             rgba(0, 0, 0, 0.1)
         ),
-        url("images/artist.jpeg");
+        url("artist.jpeg");
 
     background-size: cover;
     background-position: center;
